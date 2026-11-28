@@ -41,6 +41,7 @@ h1 em{font-style:normal;color:var(--teal)}
 .fact{background:var(--surface);padding:13px 15px}
 .fact dt{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 3px}
 .fact dd{margin:0;font-weight:600;font-size:14.5px;line-height:1.35}
+.fact:last-child{grid-column:1/-1}
 figure{margin:0}
 .hero-photo{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
 .hero-photo img{width:100%;height:520px;object-fit:cover;object-position:center 38%;display:block}
@@ -93,10 +94,7 @@ section{margin-top:48px}
 .bom p{font-size:13px;margin:12px 0 0}
 
 /* footer */
-.avail{margin-top:40px;border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:22px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
-.avail h2{font-size:19px;margin:0 0 4px}
-.avail p{margin:0;color:var(--muted);font-size:14.5px;max-width:62ch}
-footer{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted)}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted)}
 @media(max-width:860px){
   .hero{grid-template-columns:1fr}
   .hero-photo img{height:420px}
@@ -119,13 +117,12 @@ footer{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);display
     <div>
       <p class="kicker">Design → Make → Test — in that order</p>
       <h1>I design things<br>I can actually <em>make.</em></h1>
-      <p class="lede">I'm Rochan Brown — a second-year <strong>BSc Mathematics &amp; Economics student at the University of Nottingham</strong> and a <strong>Hardware &amp; Mechanical Team member in the Nottingham Robotics Society</strong> competition team (Unibots 26/27).</p>
+      <p class="lede">I'm Rochan Brown — a second-year <strong>BSc Mathematics &amp; Economics student at the University of Nottingham</strong> and a <strong>member of the Nottingham Robotics Society</strong>. I'm not on the competition team yet — I'll find out next week whether I'm on the competition team or the casual team.</p>
       <p class="sub">This sheet is deliberately small and honest: three Fusion 360 designs I modelled for real manufacture, and the home CNC machine I built them for. No renders I couldn't produce, no projects I didn't do.</p>
       <dl class="facts">
         <div class="fact"><dt>University</dt><dd>University of Nottingham — BSc Maths &amp; Economics, graduating 2028</dd></div>
-        <div class="fact"><dt>Robotics</dt><dd>Robotics Society — Hardware &amp; Mechanical Team, from Sept 2026</dd></div>
+        <div class="fact"><dt>Robotics</dt><dd>Robotics Society member — competition or casual team to be confirmed next week</dd></div>
         <div class="fact"><dt>Workshop</dt><dd>DIY MPCNC Primo CNC + Elegoo Centauri Carbon FDM printer, at home</dd></div>
-        <div class="fact"><dt>Looking for</dt><dd>12–14 month robotics placement in Japan, July 2027 – Sept 2028</dd></div>
       </dl>
     </div>
 
@@ -196,7 +193,7 @@ footer{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);display
       <div class="step"><b>01 · CAD</b><p>Autodesk Fusion 360 <span>— parametric modelling, parts designed as separate printable / machinable components.</span></p></div>
       <div class="step"><b>02 · Print</b><p>FDM in PLA / Matte PLA / PETG <span>— Elegoo Centauri Carbon, sliced in Orca Slicer, functional fixtures and multi-part figurines.</span></p></div>
       <div class="step"><b>03 · Machine</b><p>CNC milling &amp; carving <span>— MPCNC Primo, Inkscape-to-G-code for signs and spoilboard work, pen plotting.</span></p></div>
-      <div class="step"><b>04 · Electronics</b><p>Arduino &amp; control boards <span>— BigTreeTech boards, stepper control, and ROS 2 as the next step into robotics software.</span></p></div>
+      <div class="step"><b>04 · Electronics</b><p>Arduino &amp; control boards <span>— BigTreeTech boards and stepper control. I haven't used ROS 2 yet — I plan to learn it during my next longer break.</span></p></div>
     </div>
   </section>
 
@@ -209,7 +206,7 @@ footer{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);display
         <li><div><strong>A two-axis pan–tilt robot head.</strong> <span>Two servos, an Arduino, and a small camera / sensor mount — my first moving, actuated build, not just a static model.</span></div></li>
         <li><div><strong>Brackets designed in Fusion 360 like the Gromit parts.</strong> <span>Printed on the Centauri Carbon; the base plate is cut on the MPCNC, reusing the sign workflow.</span></div></li>
         <li><div><strong>No exotic parts.</strong> <span>Standard servos, M3 fixings, and printed joints — nothing that needs a supplier I don't have.</span></div></li>
-        <li><div><strong>Then: simple tracking code.</strong> <span>Arduino first, ROS 2 after — so the mechanism and the software both stay within what I can test at home.</span></div></li>
+        <li><div><strong>Then: simple tracking code.</strong> <span>Arduino first, so the mechanism and the software both stay within what I can test at home. ROS 2 comes later — I haven't used it yet, and I plan to learn it during my next month-long break.</span></div></li>
       </ol>
     </div>
     <div class="bom">
@@ -223,13 +220,6 @@ footer{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);display
       <p>It's the honest next step from static models to a robot: same machines, same workflow, one new capability at a time.</p>
     </div>
   </section>
-
-  <div class="avail">
-    <div>
-      <h2>Seeking a robotics placement — Japan, July 2027 to September 2028</h2>
-      <p>I'm looking for 12–14 months with a small-to-medium Japanese company designing and manufacturing its own physical robot hardware. I bring CAD, printing, and CNC making — and I'm learning Japanese daily.</p>
-    </div>
-  </div>
 
   <footer>
     <span>Rochan Brown · BSc Mathematics &amp; Economics, University of Nottingham (2028)</span>
