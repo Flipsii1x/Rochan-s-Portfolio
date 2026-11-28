@@ -78,7 +78,8 @@ section{margin-top:48px}
 .step p span{color:var(--muted)}
 
 /* next build */
-.next{background:var(--ink);color:var(--bg);border-radius:18px;padding:28px;display:grid;grid-template-columns:1.05fr .95fr;gap:28px}
+.next{background:var(--ink);color:var(--bg);border-radius:18px;padding:28px}
+.next p{max-width:62ch}
 .next .kicker{color:#7dd3ce}
 .next h2{font-family:"Archivo",sans-serif;font-size:30px;line-height:1.1;margin:0 0 12px;color:var(--bg)}
 .next p{color:color-mix(in srgb, var(--bg) 82%, transparent);font-size:15.5px;margin:0 0 14px}
@@ -200,33 +201,10 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);display
 
   <section class="next" aria-labelledby="next-h">
     <div>
-      <p class="kicker">Next build — a basic robot arm</p>
-      <h2 id="next-h">A desktop robot arm,<br>like the SO-101.</h2>
-      <p>I'm replacing the pan–tilt head idea with this: a <strong>basic, proven desktop robot arm in the style of the SO-101 / SO-ARM101</strong> — an open, low-cost arm built from smart servos and 3D-printed parts. I'm in Nottingham during term and my printer and CNC are in Welwyn Garden City, so I'm planning it now and will build it next break at home. It's deliberately not a humanoid or a from-scratch design — it's a known, doable build I can actually finish:</p>
-      <ol>
-        <li><div><strong>The arm itself: base, shoulder, elbow, wrist and gripper.</strong> <span>Six servo joints in total — rotating base, lifting shoulder and elbow, wrist pitch and roll, and an opening / closing gripper that can pick up small, light objects.</span></div></li>
-        <li><div><strong>I print the structure myself.</strong> <span>The SO-101 kit is the servos, board and cables — the printed parts aren't included. I'll print the links, joint housings and gripper on my Elegoo Centauri Carbon in PLA / PETG, the same multi-part workflow as the Gromit build, and model any brackets or changes in Fusion 360.</span></div></li>
-        <li><div><strong>Assemble it on a solid base.</strong> <span>The arm mounts to a flat base plate I can cut on the MPCNC — reusing the sign workflow — so it stays stable when the shoulder and elbow move under load.</span></div></li>
-        <li><div><strong>Then learn to control it, step by step.</strong> <span>Start basic: power it up, calibrate each joint, and move it joint-by-joint. Then simple pick-and-place routines. That's the real learning — servo control, wiring, and basic arm kinematics — at a level I can test at home. ROS 2 comes later; I haven't used it yet and plan to learn it during my next month-long break.</span></div></li>
-      </ol>
-    </div>
-    <div class="bom">
-      <h3>What it needs</h3>
-      <ul>
-        <li><strong>SO-101 / SO-ARM101 servo kit</strong> — smart servos, control board, cables and power; the one verified UK offer I found was £252, printed parts not included</li>
-        <li><strong>Printed parts printed by me</strong> — arm links, joints and gripper, printed at home on the Centauri Carbon</li>
-        <li><strong>Base plate</strong> — cut on the MPCNC or printed, plus standard M3 fixings</li>
-        <li><strong>A laptop for control</strong> — for calibration and the first movement code</li>
-      </ul>
-      <h3 style="margin-top:18px">Why this one?</h3>
-      <ul>
-        <li>Builds directly on the Gromit work — multi-part printed components that have to fit together, except now they have to <em>move</em> together too</li>
-        <li>Builds directly on the sign work — a flat, accurate base and careful positioning</li>
-        <li>Adds the missing pieces in one project: <strong>multiple joints, a gripper, wiring and control</strong></li>
-        <li>Basic and proven — I'm following a similar open design that beginners actually finish, not inventing an arm from scratch</li>
-        <li>Small enough to finish, test, and iterate in a single break</li>
-      </ul>
-      <p>It's the honest next step from static models to a real robot: same printer, same CNC, same workflow — now with an arm that moves and grips.</p>
+      <p class="kicker">Next build</p>
+      <h2 id="next-h">A small desktop robot arm.</h2>
+      <p>Next project is a basic robot arm, along the lines of the SO-101 — servos and 3D-printed parts, with a gripper. The kit is just the servos, board and cables, so I'll print the arm itself on my Centauri Carbon and cut a base plate for it on the MPCNC.</p>
+      <p>I'm in Nottingham during term and the machines are at home, so I'll build it next break. Mainly I want to learn the basics properly: wiring the servos up, calibrating each joint, and getting it to pick things up.</p>
     </div>
   </section>
 
